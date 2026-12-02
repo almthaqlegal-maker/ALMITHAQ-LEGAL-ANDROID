@@ -1,0 +1,12 @@
+{
+  "appId": "com.almithaq.legal",
+  "appName": "ALMITHAQ LEGAL",
+  "webDir": "www",
+  "server": {
+    "url": "https://almithaq-legal-lawyer-cairo-abdelhalim.pages.dev",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

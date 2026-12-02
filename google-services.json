@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "27875273881",
+    "project_id": "almithaq-legal",
+    "storage_bucket": "almithaq-legal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27875273881:android:7cd3ca2069c17b935a1c08",
+        "android_client_info": {
+          "package_name": "com.almithaq.legal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBu37ejtyldShonPR44Y5QI5kaQOVRyek0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
