@@ -39,6 +39,9 @@ jobs:
             cp "$RUNNER_TEMP/google-services.json" android/app/google-services.json
           fi
 
+      - name: Create assets directory
+        run: mkdir -p android/app/src/main/assets
+
       - name: Sync Android
         run: npx cap sync android
 
