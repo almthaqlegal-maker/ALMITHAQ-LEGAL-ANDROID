@@ -22,8 +22,22 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Save Firebase configuration
+        run: |
+          if [ -f android/app/google-services.json ]; then
+            cp android/app/google-services.json "$RUNNER_TEMP/google-services.json"
+          fi
+
       - name: Create Android project
-        run: npx cap add android
+        run: |
+          rm -rf android
+          npx cap add android
+
+      - name: Restore Firebase configuration
+        run: |
+          if [ -f "$RUNNER_TEMP/google-services.json" ]; then
+            cp "$RUNNER_TEMP/google-services.json" android/app/google-services.json
+          fi
 
       - name: Sync Android
         run: npx cap sync android
