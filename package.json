@@ -1,19 +1,17 @@
 {
-  "name": "almithaq-legal-mobile",
+  "name": "almithaq-legal-android",
   "version": "1.0.0",
   "private": true,
-  "description": "ALMITHAQ LEGAL Android app wrapper",
+  "description": "ALMITHAQ LEGAL mobile wrapper and legal office web system",
   "scripts": {
-    "sync": "cap sync android",
-    "open:android": "cap open android",
-    "build:android": "cd android && gradlew.bat assembleDebug"
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
   },
   "dependencies": {
-    "@capacitor/android": "^7.4.3",
-    "@capacitor/core": "^7.4.3",
-    "@capacitor/push-notifications": "^7.0.3"
+    "@capacitor/android": "6.2.0",
+    "@capacitor/core": "6.2.0"
   },
   "devDependencies": {
-    "@capacitor/cli": "^7.4.3"
+    "@capacitor/cli": "6.2.0"
   }
 }

@@ -1,2 +1,1 @@
-# ALMITHAQ-LEGAL-ANDROID
-تطبيق ALMITHAQ LEGAL لإدارة مكاتب المحاماة والاستشارات القانونية، يشمل إدارة القضايا والجلسات والعملاء والمحامين، ومتابعة الأتعاب والتحصيلات والمستندات، مع إشعارات وتنبيهات تلقائية قبل مواعيد الجلسات بـ24 ساعة، ونظام صلاحيات منفصل للمدير والمحامين والعملاء.
+ALMITHAQ LEGAL web system and Android build wrapper. See README_AR.md for Arabic setup instructions.

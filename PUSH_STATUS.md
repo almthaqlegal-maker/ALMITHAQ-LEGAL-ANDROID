@@ -1,0 +1,2 @@
+FCM STATUS: NOT YET IMPLEMENTED.
+The Firebase config file is preserved and the Google Services Gradle plugin is enabled when the file exists. This is not sufficient for push notifications. The application still needs native push permission/token registration, a secure API endpoint to save per-user device tokens, and scheduled backend delivery via Firebase Admin credentials. Never put Firebase service-account private keys in this repository.
